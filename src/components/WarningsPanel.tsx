@@ -8,6 +8,8 @@ type Warning = {
   nextAction: string;
 };
 
+const factoryRunId = "8645a379";
+
 const warnings: Warning[] = [
   {
     id: 1,
@@ -49,7 +51,7 @@ export default function WarningsPanel() {
 
   return (
     <section className="panel warning-panel">
-      <p className="panel-label">#5705 · AI generated PoC</p>
+      <p className="panel-label">#5705 · AI generated PoC · Run {factoryRunId}</p>
       <h2>Canvas Warnings</h2>
       <p>
         Warnings are now grouped by severity with plain-language explanations
